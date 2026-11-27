@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "RN Store",
+    "slug": "rn-store-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [["@stripe/stripe-react-native", { "merchantIdentifier": "merchant.sample.store" }]]
+  }
+}

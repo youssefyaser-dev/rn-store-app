@@ -1,0 +1,3 @@
+Payment server on :4299 (demo mode, no Stripe key)
+{"amount":9800,"demo":true,"clientSecret":null}
+{"error":"Unknown product x"}
