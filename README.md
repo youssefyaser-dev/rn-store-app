@@ -5,13 +5,13 @@ A small React Native (Expo) store: product list, cart, and a card checkout that 
 ## What it shows
 - Cart logic kept in plain functions (`cart.js`) so it is easy to test.
 - Payment flow done the usual safe way: the app asks `server.js` to create a PaymentIntent, the server works out the price itself from its own price list, and the card details go straight from the app to Stripe.
-- Demo mode: if the server has no Stripe key it skips the card step, so the whole flow can be clicked through without any account.
+- Sample mode: if the server has no Stripe key it skips the card step, so the whole flow can be clicked through without any account.
 
 ## Run it
 ```
 npm install
 node test.js                # cart and pricing tests, no network
-node server.js              # payment server on :4242 (demo mode without a key)
+node server.js              # payment server on :4242 (sample mode without a key)
 npx expo start              # open in Expo Go
 ```
 Test mode with Stripe:
@@ -30,7 +30,7 @@ Use test card `4242 4242 4242 4242`, any future date, any CVC. Only test keys be
 | `api.js` | Calls the payment server |
 | `server.js` | Node 18 server, no dependencies |
 | `test.js` | Tests for cart and server pricing |
-| `output.txt` | Output of a demo-mode server run |
+| `output.txt` | Output of a sample-mode server run |
 
 ## Status
 The tests and the server were run locally (see `output.txt`). The app screens were written against the Expo SDK 51 and Stripe React Native APIs and have not been tested on a physical device or published to a store.
